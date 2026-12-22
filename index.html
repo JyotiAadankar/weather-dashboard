@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Live Weather 3D</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-sky="night-clear">
+<canvas id="scene" aria-hidden="true"></canvas>
+<main>
+  <form id="search">
+    <input id="q" type="search" placeholder="Search a city" aria-label="City name" autocomplete="off">
+    <button type="submit">Search</button>
+    <button type="button" id="locate" title="Use my location" aria-label="Use my location">📍</button>
+  </form>
+
+  <p id="clock" class="muted"></p>
+  <h1 id="place">Pune</h1>
+  <p id="temp" class="temp">--°</p>
+  <p id="cond" class="cond">Loading…</p>
+
+  <section class="stats">
+    <div><span>Feels like</span><b id="feels">--</b></div>
+    <div><span>Humidity</span><b id="hum">--</b></div>
+    <div><span>Wind</span><b id="wind">--</b></div>
+    <div><span>Pressure</span><b id="pres">--</b></div>
+  </section>
+
+  <section class="forecast" id="forecast" aria-label="5 day forecast"></section>
+  <p id="status" class="muted" role="status"></p>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
